@@ -1,161 +1,168 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f8f5">
-
-    <title>Returning to Socials</title>
-
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 24px;
-            font-family: Arial, sans-serif;
-            background: #f7f8f5;
-            color: #222;
-        }
-
-        .card {
-            width: 100%;
-            max-width: 380px;
-            background: white;
-            padding: 32px 24px;
-            border-radius: 20px;
-            text-align: center;
-            box-shadow: 0 8px 35px rgba(0,0,0,.07);
-        }
-
-        .icon {
-            width: 60px;
-            height: 60px;
-            display: grid;
-            place-items: center;
-            margin: auto auto 20px;
-            background: #eeeaff;
-            color: #6c5ce7;
-            border-radius: 18px;
-            font-size: 28px;
-        }
-
-        h2 {
-            font-size: 22px;
-            margin-bottom: 10px;
-        }
-
-        p {
-            color: #777;
-            font-size: 14px;
-            line-height: 1.6;
-        }
-
-        .btn {
-            display: block;
-            width: 100%;
-            padding: 16px;
-            margin-top: 14px;
-            border-radius: 12px;
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .primary {
-            color: white;
-            background: #6c5ce7;
-        }
-
-        .secondary {
-            color: white;
-            background: #292929;
-        }
-
-        #status {
-            margin-top: 18px;
-            font-size: 12px;
-            color: #888;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f4">
+  <meta name="referrer" content="no-referrer">
+  <title>Return to 54 African Intelligence</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      background: #f5f6f4;
+      color: #18201d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      background: #f5f6f4;
+    }
+    main {
+      width: min(100%, 420px);
+      padding: 34px 26px 26px;
+      border: 1px solid #e5e9e5;
+      border-radius: 24px;
+      background: #fff;
+      text-align: center;
+      box-shadow: 0 18px 55px rgba(25, 40, 31, .08);
+    }
+    .mark {
+      width: 62px;
+      height: 62px;
+      margin: 0 auto 19px;
+      display: grid;
+      place-items: center;
+      border-radius: 19px;
+      background: #e9f1ec;
+      color: #245b3d;
+      font-size: 22px;
+      font-weight: 850;
+      letter-spacing: -1.5px;
+    }
+    .eyebrow {
+      margin: 0 0 9px;
+      color: #6b786f;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(21px, 5vw, 25px);
+      line-height: 1.2;
+      letter-spacing: -.7px;
+    }
+    p {
+      margin: 12px 0 0;
+      color: #68736c;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .actions { margin-top: 24px; display: grid; gap: 10px; }
+    a {
+      min-height: 50px;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 13px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 750;
+    }
+    .primary { background: #245b3d; color: #fff; }
+    .secondary {
+      border: 1px solid #e0e6e1;
+      background: #f8faf8;
+      color: #27352d;
+    }
+    #androidIntent { display: none; }
+    #status {
+      margin-top: 18px;
+      color: #778179;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+    .footnote {
+      margin-top: 22px;
+      color: #9aa29c;
+      font-size: 10px;
+    }
+  </style>
 </head>
-
 <body>
+  <main>
+    <div class="mark" aria-hidden="true">54</div>
+    <p class="eyebrow">African Intelligence</p>
+    <h1 id="heading">Returning to the app</h1>
+    <p id="message">Your sign-in response has been received. We are opening 54 African Intelligence.</p>
 
-<div class="card">
-
-    <div class="icon">✓</div>
-
-    <h2 id="heading">Login successful!</h2>
-
-    <p id="message">
-        Your account has been connected.
-        Return to Socials to continue.
-    </p>
-
-    <a id="openApp" class="btn primary" href="#">
-        Open Socials
-    </a>
-
-    <a id="openIntent" class="btn secondary" href="#">
-        Alternative app launch
-    </a>
-
-    <div id="status">
-        Ready to return to the application.
+    <div class="actions">
+      <a id="openApp" class="primary" href="africanintelligence://login-callback/">Open 54 African Intelligence</a>
+      <a id="androidIntent" class="secondary" href="#">Try Android app link</a>
     </div>
 
-</div>
+    <div id="status" role="status" aria-live="polite">Opening the app…</div>
+    <div class="footnote">You can close this page after the app opens.</div>
+  </main>
 
-<script>
-(function () {
+  <script>
+    (() => {
+      // This must match AndroidManifest.xml, Info.plist and AppController.
+      const APP_SCHEME = 'africanintelligence';
+      const APP_HOST = 'login-callback';
+      const ANDROID_PACKAGE = 'com.fifty_four.african_intelligence';
 
-    const SCHEME = 'socialhub';
-    const PACKAGE = 'com.example.socials';
+      const response = `${window.location.search || ''}${window.location.hash || ''}`;
+      const appUrl = `${APP_SCHEME}://${APP_HOST}/${response}`;
+      const intentUrl = `intent://${APP_HOST}/${response}` +
+        `#Intent;scheme=${APP_SCHEME};package=${ANDROID_PACKAGE};end`;
 
-    // TikTok returns code, state or error in the query string.
-    const params = window.location.search;
+      const openApp = document.getElementById('openApp');
+      const androidIntent = document.getElementById('androidIntent');
+      const heading = document.getElementById('heading');
+      const message = document.getElementById('message');
+      const status = document.getElementById('status');
+      const query = new URLSearchParams(window.location.search);
+      const error = query.get('error_description') || query.get('error');
+      const hasAuthResponse = query.has('code') || query.has('error') ||
+        query.has('error_code') || query.has('error_description') ||
+        window.location.hash.includes('access_token=');
 
-    // Construct the OAuth callback.
-    const callback =
-        SCHEME + '://oauth/callback' + params;
+      openApp.href = appUrl;
+      androidIntent.href = intentUrl;
 
-    // Android intent alternative.
-    const intent =
-        'intent://oauth/callback' + params +
-        '#Intent;' +
-        'scheme=' + SCHEME + ';' +
-        'package=' + PACKAGE + ';' +
-        'end';
+      if (/Android/i.test(navigator.userAgent)) {
+        androidIntent.style.display = 'flex';
+      }
 
-    const openApp = document.getElementById('openApp');
-    const openIntent = document.getElementById('openIntent');
+      if (error) {
+        heading.textContent = 'Sign-in needs attention';
+        message.textContent = error;
+        status.textContent = 'Returning the sign-in response to the app…';
+      } else if (hasAuthResponse) {
+        heading.textContent = 'Sign-in complete';
+        message.textContent = 'Your sign-in response has been received. Return to 54 African Intelligence to finish signing in.';
+        status.textContent = 'Opening the app…';
+      } else {
+        heading.textContent = 'Return to the app';
+        message.textContent = 'No authentication response was found in this page address. Start sign-in again from the app.';
+        status.textContent = 'Waiting for an authentication response.';
+      }
 
-    // Real anchor links: browser receives a user gesture.
-    openApp.href = callback;
-    openIntent.href = intent;
-
-    // Display OAuth errors without hiding them.
-    const search = new URLSearchParams(params);
-    const error = search.get('error');
-
-    if (error) {
-        document.getElementById('heading').textContent =
-            'Authentication was not completed';
-
-        document.getElementById('message').textContent =
-            search.get('error_description') || error;
-    }
-
-})();
-</script>
-
+      // The automatic attempt is convenient; the visible link remains as a
+      // fallback for browsers that require a user gesture to open another app.
+      if (hasAuthResponse) {
+        window.setTimeout(() => window.location.replace(appUrl), 450);
+      }
+    })();
+  </script>
 </body>
 </html>
